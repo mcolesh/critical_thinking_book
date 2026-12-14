@@ -1,0 +1,1283 @@
+[
+ {
+  "type": "journal-article",
+  "DOI": "10.1068/p281059",
+  "id": "simons1999",
+  "title": "Gorillas in Our Midst: Sustained Inattentional Blindness for Dynamic Events",
+  "author": [
+   {
+    "family": "Simons",
+    "given": "Daniel J"
+   },
+   {
+    "family": "Chabris",
+    "given": "Christopher F"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1999,
+     9
+    ]
+   ]
+  },
+  "container-title": "Perception",
+  "volume": "28",
+  "issue": "9",
+  "page": "1059-1074",
+  "publisher": "SAGE Publications",
+  "URL": "http://dx.doi.org/10.1068/p281059"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1016/s0022-5371(74)80011-3",
+  "id": "loftus1974",
+  "title": "Reconstruction of automobile destruction: An example of the interaction between language and memory",
+  "author": [
+   {
+    "family": "Loftus",
+    "given": "Elizabeth F."
+   },
+   {
+    "family": "Palmer",
+    "given": "John C."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1974,
+     10
+    ]
+   ]
+  },
+  "container-title": "Journal of Verbal Learning and Verbal Behavior",
+  "volume": "13",
+  "issue": "5",
+  "page": "585-589",
+  "publisher": "Elsevier BV",
+  "URL": "http://dx.doi.org/10.1016/S0022-5371(74)80011-3"
+ },
+ {
+  "type": "paper-conference",
+  "title": "Does language shape memory? Revisiting Loftus and Palmer (1974)",
+  "author": [
+   {
+    "family": "Holmes"
+   },
+   {
+    "family": "Kassin"
+   },
+   {
+    "family": "Flusberg"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "Proceedings of the Annual Meeting of the Cognitive Science Society, 46",
+  "page": "5349-5355",
+  "URL": "https://escholarship.org/uc/item/0wk430xs",
+  "id": "holmes2024"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1017/s0140525x01003922",
+  "id": "cowan2001",
+  "title": "The magical number 4 in short-term memory: A reconsideration of mental storage capacity",
+  "author": [
+   {
+    "family": "Cowan",
+    "given": "Nelson"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2001,
+     2
+    ]
+   ]
+  },
+  "container-title": "Behavioral and Brain Sciences",
+  "volume": "24",
+  "issue": "1",
+  "page": "87-114",
+  "publisher": "Cambridge University Press (CUP)",
+  "URL": "http://dx.doi.org/10.1017/S0140525X01003922"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1177/0963721409359277",
+  "id": "cowan2010",
+  "title": "The Magical Mystery Four: How Is Working Memory Capacity Limited, and Why?",
+  "author": [
+   {
+    "family": "Cowan",
+    "given": "Nelson"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010,
+     2
+    ]
+   ]
+  },
+  "container-title": "Current Directions in Psychological Science",
+  "volume": "19",
+  "issue": "1",
+  "page": "51-57",
+  "publisher": "SAGE Publications",
+  "URL": "http://dx.doi.org/10.1177/0963721409359277"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1073/pnas.0903620106",
+  "id": "ophir2009",
+  "title": "Cognitive control in media multitaskers",
+  "author": [
+   {
+    "family": "Ophir",
+    "given": "Eyal"
+   },
+   {
+    "family": "Nass",
+    "given": "Clifford"
+   },
+   {
+    "family": "Wagner",
+    "given": "Anthony D."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2009,
+     9,
+     15
+    ]
+   ]
+  },
+  "container-title": "Proceedings of the National Academy of Sciences",
+  "volume": "106",
+  "issue": "37",
+  "page": "15583-15587",
+  "publisher": "National Academy of Sciences",
+  "URL": "http://dx.doi.org/10.1073/pnas.0903620106"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1073/pnas.1611612115",
+  "id": "uncapher2018",
+  "title": "Minds and brains of media multitaskers: Current findings and future directions",
+  "author": [
+   {
+    "family": "Uncapher",
+    "given": "Melina R."
+   },
+   {
+    "family": "Wagner",
+    "given": "Anthony D."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     10
+    ]
+   ]
+  },
+  "container-title": "Proceedings of the National Academy of Sciences",
+  "volume": "115",
+  "issue": "40",
+  "page": "9889-9896",
+  "publisher": "National Academy of Sciences",
+  "URL": "http://dx.doi.org/10.1073/pnas.1611612115"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1037/a0018883",
+  "id": "lim2010",
+  "title": "A meta-analysis of the impact of short-term sleep deprivation on cognitive variables.",
+  "author": [
+   {
+    "family": "Lim",
+    "given": "Julian"
+   },
+   {
+    "family": "Dinges",
+    "given": "David F."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010,
+     5
+    ]
+   ]
+  },
+  "container-title": "Psychological Bulletin",
+  "volume": "136",
+  "issue": "3",
+  "page": "375-389",
+  "publisher": "American Psychological Association (APA)",
+  "URL": "http://dx.doi.org/10.1037/a0018883"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1016/j.neubiorev.2016.06.038",
+  "id": "shields2016",
+  "title": "The effects of acute stress on core executive functions: A meta-analysis and comparison with cortisol",
+  "author": [
+   {
+    "family": "Shields",
+    "given": "Grant S."
+   },
+   {
+    "family": "Sazma",
+    "given": "Matthew A."
+   },
+   {
+    "family": "Yonelinas",
+    "given": "Andrew P."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     9
+    ]
+   ]
+  },
+  "container-title": "Neuroscience &amp; Biobehavioral Reviews",
+  "volume": "68",
+  "page": "651-668",
+  "publisher": "Elsevier BV",
+  "URL": "http://dx.doi.org/10.1016/j.neubiorev.2016.06.038"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1007/s40685-018-0069-z",
+  "id": "roetzel2019",
+  "title": "Information overload in the information age: a review of the literature from business administration, business psychology, and related disciplines with a bibliometric approach and framework development",
+  "author": [
+   {
+    "family": "Roetzel",
+    "given": "Peter Gordon"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     7,
+     6
+    ]
+   ]
+  },
+  "container-title": "Business Research",
+  "volume": "12",
+  "issue": "2",
+  "page": "479-522",
+  "publisher": "Springer Science and Business Media LLC",
+  "URL": "http://dx.doi.org/10.1007/s40685-018-0069-z"
+ },
+ {
+  "type": "book-chapter",
+  "DOI": "10.1016/s0079-6123(07)00020-9",
+  "id": "cowan2008",
+  "title": "Chapter 20 What are the differences between long-term, short-term, and working memory?",
+  "author": [
+   {
+    "family": "Cowan",
+    "given": "Nelson"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2008
+    ]
+   ]
+  },
+  "container-title": "Progress in Brain Research",
+  "page": "323-338",
+  "ISBN": [
+   "9780444531643"
+  ],
+  "publisher": "Elsevier",
+  "URL": "http://dx.doi.org/10.1016/S0079-6123(07)00020-9"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1146/annurev-psych-120710-100422",
+  "id": "baddeley2012",
+  "title": "Working Memory: Theories, Models, and Controversies",
+  "author": [
+   {
+    "family": "Baddeley",
+    "given": "Alan"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012,
+     1,
+     10
+    ]
+   ]
+  },
+  "container-title": "Annual Review of Psychology",
+  "volume": "63",
+  "issue": "1",
+  "page": "1-29",
+  "publisher": "Annual Reviews",
+  "URL": "http://dx.doi.org/10.1146/annurev-psych-120710-100422"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1038/nn.3655",
+  "id": "ma2014",
+  "title": "Changing concepts of working memory",
+  "author": [
+   {
+    "family": "Ma",
+    "given": "Wei Ji"
+   },
+   {
+    "family": "Husain",
+    "given": "Masud"
+   },
+   {
+    "family": "Bays",
+    "given": "Paul M"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     2,
+     25
+    ]
+   ]
+  },
+  "container-title": "Nature Neuroscience",
+  "volume": "17",
+  "issue": "3",
+  "page": "347-356",
+  "publisher": "Springer Science and Business Media LLC",
+  "URL": "http://dx.doi.org/10.1038/nn.3655"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1037/bul0000153",
+  "id": "oberauer2018",
+  "title": "Benchmarks for models of short-term and working memory.",
+  "author": [
+   {
+    "family": "Oberauer",
+    "given": "Klaus"
+   },
+   {
+    "family": "Lewandowsky",
+    "given": "Stephan"
+   },
+   {
+    "family": "Awh",
+    "given": "Edward"
+   },
+   {
+    "family": "Brown",
+    "given": "Gordon D. A."
+   },
+   {
+    "family": "Conway",
+    "given": "Andrew"
+   },
+   {
+    "family": "Cowan",
+    "given": "Nelson"
+   },
+   {
+    "family": "Donkin",
+    "given": "Christopher"
+   },
+   {
+    "family": "Farrell",
+    "given": "Simon"
+   },
+   {
+    "family": "Hitch",
+    "given": "Graham J."
+   },
+   {
+    "family": "Hurlstone",
+    "given": "Mark J."
+   },
+   {
+    "family": "Ma",
+    "given": "Wei Ji"
+   },
+   {
+    "family": "Morey",
+    "given": "Candice C."
+   },
+   {
+    "family": "Nee",
+    "given": "Derek Evan"
+   },
+   {
+    "family": "Schweppe",
+    "given": "Judith"
+   },
+   {
+    "family": "Vergauwe",
+    "given": "Evie"
+   },
+   {
+    "family": "Ward",
+    "given": "Geoff"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     9
+    ]
+   ]
+  },
+  "container-title": "Psychological Bulletin",
+  "volume": "144",
+  "issue": "9",
+  "page": "885-958",
+  "publisher": "American Psychological Association (APA)",
+  "URL": "http://dx.doi.org/10.1037/bul0000153"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1126/science.1056496",
+  "id": "defockert2001",
+  "title": "The Role of Working Memory in Visual Selective Attention",
+  "author": [
+   {
+    "family": "de Fockert",
+    "given": "Jan W."
+   },
+   {
+    "family": "Rees",
+    "given": "Geraint"
+   },
+   {
+    "family": "Frith",
+    "given": "Christopher D."
+   },
+   {
+    "family": "Lavie",
+    "given": "Nilli"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2001,
+     3,
+     2
+    ]
+   ]
+  },
+  "container-title": "Science",
+  "volume": "291",
+  "issue": "5509",
+  "page": "1803-1806",
+  "publisher": "American Association for the Advancement of Science (AAAS)",
+  "URL": "http://dx.doi.org/10.1126/science.1056496"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1111/j.1467-9280.2006.01723.x",
+  "id": "deneys2006",
+  "title": "Dual Processing in Reasoning: Two Systems but One Reasoner",
+  "author": [
+   {
+    "family": "Neys",
+    "given": "Wim De"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2006,
+     5
+    ]
+   ]
+  },
+  "container-title": "Psychological Science",
+  "volume": "17",
+  "issue": "5",
+  "page": "428-433",
+  "publisher": "SAGE Publications",
+  "URL": "http://dx.doi.org/10.1111/j.1467-9280.2006.01723.x"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1177/0956797613479386",
+  "id": "drew2013",
+  "title": "The Invisible Gorilla Strikes Again: Sustained Inattentional Blindness in Expert Observers",
+  "author": [
+   {
+    "family": "Drew",
+    "given": "Trafton"
+   },
+   {
+    "family": "Võ",
+    "given": "Melissa L.-H."
+   },
+   {
+    "family": "Wolfe",
+    "given": "Jeremy M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013,
+     7,
+     17
+    ]
+   ]
+  },
+  "container-title": "Psychological Science",
+  "volume": "24",
+  "issue": "9",
+  "page": "1848-1853",
+  "publisher": "SAGE Publications",
+  "URL": "http://dx.doi.org/10.1177/0956797613479386"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1068/i0386",
+  "id": "simons2010",
+  "title": "Monkeying around with the Gorillas in Our Midst: Familiarity with an Inattentional-Blindness Task Does Not Improve the Detection of Unexpected Events",
+  "author": [
+   {
+    "family": "Simons",
+    "given": "Daniel J"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010,
+     1,
+     1
+    ]
+   ]
+  },
+  "container-title": "i-Perception",
+  "volume": "1",
+  "issue": "1",
+  "page": "3-6",
+  "publisher": "SAGE Publications",
+  "URL": "http://dx.doi.org/10.1068/i0386"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1371/journal.pone.0134675",
+  "id": "kreitz2015",
+  "title": "Inattentional Blindness and Individual Differences in Cognitive Abilities",
+  "author": [
+   {
+    "family": "Kreitz",
+    "given": "Carina"
+   },
+   {
+    "family": "Furley",
+    "given": "Philip"
+   },
+   {
+    "family": "Memmert",
+    "given": "Daniel"
+   },
+   {
+    "family": "Simons",
+    "given": "Daniel J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015,
+     8,
+     10
+    ]
+   ]
+  },
+  "container-title": "PLOS ONE",
+  "volume": "10",
+  "issue": "8",
+  "page": "e0134675",
+  "publisher": "Public Library of Science (PLoS)",
+  "URL": "http://dx.doi.org/10.1371/journal.pone.0134675"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.3758/s13423-023-02431-x",
+  "id": "simons2024",
+  "title": "Individual differences in inattentional blindness",
+  "author": [
+   {
+    "family": "Simons",
+    "given": "Daniel J."
+   },
+   {
+    "family": "Hults",
+    "given": "Connor M."
+   },
+   {
+    "family": "Ding",
+    "given": "Yifan"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     1,
+     5
+    ]
+   ]
+  },
+  "container-title": "Psychonomic Bulletin &amp; Review",
+  "volume": "31",
+  "issue": "4",
+  "page": "1471-1502",
+  "publisher": "Springer Science and Business Media LLC",
+  "URL": "http://dx.doi.org/10.3758/s13423-023-02431-x"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1111/1467-9280.00386",
+  "id": "strayer2001",
+  "title": "Driven to Distraction: Dual-Task Studies of Simulated Driving and Conversing on a Cellular Telephone",
+  "author": [
+   {
+    "family": "Strayer",
+    "given": "David L."
+   },
+   {
+    "family": "Johnston",
+    "given": "William A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2001,
+     11
+    ]
+   ]
+  },
+  "container-title": "Psychological Science",
+  "volume": "12",
+  "issue": "6",
+  "page": "462-466",
+  "publisher": "SAGE Publications",
+  "URL": "http://dx.doi.org/10.1111/1467-9280.00386"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1101/lm.94705",
+  "id": "loftus2005",
+  "title": "Planting misinformation in the human mind: A 30-year investigation of the malleability of memory: \n      \n        Figure 1.",
+  "author": [
+   {
+    "family": "Loftus",
+    "given": "Elizabeth F."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2005,
+     7
+    ]
+   ]
+  },
+  "container-title": "Learning &amp; Memory",
+  "volume": "12",
+  "issue": "4",
+  "page": "361-366",
+  "publisher": "Cold Spring Harbor Laboratory",
+  "URL": "http://dx.doi.org/10.1101/lm.94705"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1371/journal.pone.0120644",
+  "id": "murre2015",
+  "title": "Replication and Analysis of Ebbinghaus’ Forgetting Curve",
+  "author": [
+   {
+    "family": "Murre",
+    "given": "Jaap M. J."
+   },
+   {
+    "family": "Dros",
+    "given": "Joeri"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015,
+     7,
+     6
+    ]
+   ]
+  },
+  "container-title": "PLOS ONE",
+  "volume": "10",
+  "issue": "7",
+  "page": "e0120644",
+  "publisher": "Public Library of Science (PLoS)",
+  "URL": "http://dx.doi.org/10.1371/journal.pone.0120644"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1016/s1364-6613(03)00028-7",
+  "id": "monsell2003",
+  "title": "Task switching",
+  "author": [
+   {
+    "family": "Monsell",
+    "given": "Stephen"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2003,
+     3
+    ]
+   ]
+  },
+  "container-title": "Trends in Cognitive Sciences",
+  "volume": "7",
+  "issue": "3",
+  "page": "134-140",
+  "publisher": "Elsevier BV",
+  "URL": "http://dx.doi.org/10.1016/S1364-6613(03)00028-7"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1037/0096-1523.27.4.763",
+  "id": "rubinstein2001",
+  "title": "Executive control of cognitive processes in task switching.",
+  "author": [
+   {
+    "family": "Rubinstein",
+    "given": "Joshua S."
+   },
+   {
+    "family": "Meyer",
+    "given": "David E."
+   },
+   {
+    "family": "Evans",
+    "given": "Jeffrey E."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2001
+    ]
+   ]
+  },
+  "container-title": "Journal of Experimental Psychology: Human Perception and Performance",
+  "volume": "27",
+  "issue": "4",
+  "page": "763-797",
+  "publisher": "American Psychological Association (APA)",
+  "URL": "http://dx.doi.org/10.1037/0096-1523.27.4.763"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1037/a0019842",
+  "id": "kiesel2010",
+  "title": "Control and interference in task switching—A review.",
+  "author": [
+   {
+    "family": "Kiesel",
+    "given": "Andrea"
+   },
+   {
+    "family": "Steinhauser",
+    "given": "Marco"
+   },
+   {
+    "family": "Wendt",
+    "given": "Mike"
+   },
+   {
+    "family": "Falkenstein",
+    "given": "Michael"
+   },
+   {
+    "family": "Jost",
+    "given": "Kerstin"
+   },
+   {
+    "family": "Philipp",
+    "given": "Andrea M."
+   },
+   {
+    "family": "Koch",
+    "given": "Iring"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "container-title": "Psychological Bulletin",
+  "volume": "136",
+  "issue": "5",
+  "page": "849-874",
+  "publisher": "American Psychological Association (APA)",
+  "URL": "http://dx.doi.org/10.1037/a0019842"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.3758/s13414-017-1408-4",
+  "id": "wiradhany2017",
+  "title": "Cognitive control in media multitaskers: Two replication studies and a meta-Analysis",
+  "author": [
+   {
+    "family": "Wiradhany",
+    "given": "Wisnu"
+   },
+   {
+    "family": "Nieuwenstein",
+    "given": "Mark R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     8,
+     24
+    ]
+   ]
+  },
+  "container-title": "Attention, Perception, &amp; Psychophysics",
+  "volume": "79",
+  "issue": "8",
+  "page": "2620-2641",
+  "publisher": "Springer Science and Business Media LLC",
+  "URL": "http://dx.doi.org/10.3758/s13414-017-1408-4"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1016/j.neubiorev.2017.07.010",
+  "id": "lowe2017",
+  "title": "The neurocognitive consequences of sleep restriction: A meta-analytic review",
+  "author": [
+   {
+    "family": "Lowe",
+    "given": "Cassandra J."
+   },
+   {
+    "family": "Safati",
+    "given": "Adrian"
+   },
+   {
+    "family": "Hall",
+    "given": "Peter A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     9
+    ]
+   ]
+  },
+  "container-title": "Neuroscience &amp; Biobehavioral Reviews",
+  "volume": "80",
+  "page": "586-604",
+  "publisher": "Elsevier BV",
+  "URL": "http://dx.doi.org/10.1016/j.neubiorev.2017.07.010"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1037/bul0000100",
+  "id": "shields2017",
+  "title": "The effects of acute stress on episodic memory: A meta-analysis and integrative review.",
+  "author": [
+   {
+    "family": "Shields",
+    "given": "Grant S."
+   },
+   {
+    "family": "Sazma",
+    "given": "Matthew A."
+   },
+   {
+    "family": "McCullough",
+    "given": "Andrew M."
+   },
+   {
+    "family": "Yonelinas",
+    "given": "Andrew P."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     6
+    ]
+   ]
+  },
+  "container-title": "Psychological Bulletin",
+  "volume": "143",
+  "issue": "6",
+  "page": "636-675",
+  "publisher": "American Psychological Association (APA)",
+  "URL": "http://dx.doi.org/10.1037/bul0000100"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1037/bul0000060",
+  "id": "starcke2016",
+  "title": "Effects of stress on decisions under uncertainty: A meta-analysis.",
+  "author": [
+   {
+    "family": "Starcke",
+    "given": "Katrin"
+   },
+   {
+    "family": "Brand",
+    "given": "Matthias"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "container-title": "Psychological Bulletin",
+  "volume": "142",
+  "issue": "9",
+  "page": "909-933",
+  "publisher": "American Psychological Association (APA)",
+  "URL": "http://dx.doi.org/10.1037/bul0000060"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.3389/fpsyg.2023.1122200",
+  "id": "arnold2023",
+  "title": "Dealing with information overload: a comprehensive review",
+  "author": [
+   {
+    "family": "Arnold",
+    "given": "Miriam"
+   },
+   {
+    "family": "Goldschmitt",
+    "given": "Mascha"
+   },
+   {
+    "family": "Rigotti",
+    "given": "Thomas"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     6,
+     21
+    ]
+   ]
+  },
+  "container-title": "Frontiers in Psychology",
+  "volume": "14",
+  "publisher": "Frontiers Media SA",
+  "URL": "http://dx.doi.org/10.3389/fpsyg.2023.1122200"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1080/01972240490507974",
+  "id": "eppler2004",
+  "title": "The Concept of Information Overload: A Review of Literature from Organization Science, Accounting, Marketing, MIS, and Related Disciplines",
+  "author": [
+   {
+    "family": "Eppler",
+    "given": "Martin J."
+   },
+   {
+    "family": "Mengis",
+    "given": "Jeanne"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2004,
+     11
+    ]
+   ]
+  },
+  "container-title": "The Information Society",
+  "volume": "20",
+  "issue": "5",
+  "page": "325-344",
+  "publisher": "Informa UK Limited",
+  "URL": "http://dx.doi.org/10.1080/01972240490507974"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1002/acp.1638",
+  "id": "hyman2010",
+  "title": "Did you see the unicycling clown? Inattentional blindness while walking and talking on a cell phone",
+  "author": [
+   {
+    "family": "Hyman",
+    "given": "Ira E."
+   },
+   {
+    "family": "Boss",
+    "given": "S. Matthew"
+   },
+   {
+    "family": "Wise",
+    "given": "Breanne M."
+   },
+   {
+    "family": "McKenzie",
+    "given": "Kira E."
+   },
+   {
+    "family": "Caggiano",
+    "given": "Jenna M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010,
+     6,
+     23
+    ]
+   ]
+  },
+  "container-title": "Applied Cognitive Psychology",
+  "volume": "24",
+  "issue": "5",
+  "page": "597-607",
+  "publisher": "Wiley",
+  "URL": "http://dx.doi.org/10.1002/acp.1638"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1177/1071181321651302",
+  "id": "raghunath2021",
+  "title": "Car Crash Speed Estimates Not Biased by Leading Questions",
+  "author": [
+   {
+    "family": "Raghunath",
+    "given": "N."
+   },
+   {
+    "family": "Fultz",
+    "given": "A.A."
+   },
+   {
+    "family": "Sanchez",
+    "given": "C.A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     9
+    ]
+   ]
+  },
+  "container-title": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting",
+  "volume": "65",
+  "issue": "1",
+  "page": "848-853",
+  "publisher": "SAGE Publications",
+  "URL": "http://dx.doi.org/10.1177/1071181321651302"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1111/lcrp.12242",
+  "id": "odonnell2025",
+  "title": "Does blatantly contradictory information reduce the misinformation effect? A Registered Report replication of Loftus (1979)",
+  "author": [
+   {
+    "family": "O'Donnell",
+    "given": "Rachel"
+   },
+   {
+    "family": "Chan",
+    "given": "Jason C. K."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     5,
+     14
+    ]
+   ]
+  },
+  "container-title": "Legal and Criminological Psychology",
+  "volume": "30",
+  "issue": "1",
+  "page": "3-26",
+  "publisher": "Wiley",
+  "URL": "http://dx.doi.org/10.1111/lcrp.12242"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1037/h0101798",
+  "id": "blank2014",
+  "title": "How to protect eyewitness memory against the misinformation effect: A meta-analysis of post-warning studies.",
+  "author": [
+   {
+    "family": "Blank",
+    "given": "Hartmut"
+   },
+   {
+    "family": "Launay",
+    "given": "Céline"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     6
+    ]
+   ]
+  },
+  "container-title": "Journal of Applied Research in Memory and Cognition",
+  "volume": "3",
+  "issue": "2",
+  "page": "77-88",
+  "publisher": "American Psychological Association (APA)",
+  "URL": "http://dx.doi.org/10.1037/h0101798"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1207/s15516709cog1202_4",
+  "id": "sweller1988",
+  "title": "Cognitive Load During Problem Solving: Effects on Learning",
+  "author": [
+   {
+    "family": "Sweller",
+    "given": "John"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1988,
+     4
+    ]
+   ]
+  },
+  "container-title": "Cognitive Science",
+  "volume": "12",
+  "issue": "2",
+  "page": "257-285",
+  "publisher": "Wiley",
+  "URL": "http://dx.doi.org/10.1207/s15516709cog1202_4"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1086/651235",
+  "id": "scheibehenne2010",
+  "title": "Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload",
+  "author": [
+   {
+    "family": "Scheibehenne",
+    "given": "Benjamin"
+   },
+   {
+    "family": "Greifeneder",
+    "given": "Rainer"
+   },
+   {
+    "family": "Todd",
+    "given": "Peter M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010,
+     10
+    ]
+   ]
+  },
+  "container-title": "Journal of Consumer Research",
+  "volume": "37",
+  "issue": "3",
+  "page": "409-425",
+  "publisher": "Oxford University Press (OUP)",
+  "URL": "http://dx.doi.org/10.1086/651235"
+ },
+ {
+  "type": "journal-article",
+  "DOI": "10.1037/h0043158",
+  "id": "miller1956",
+  "title": "The magical number seven, plus or minus two: Some limits on our capacity for processing information.",
+  "author": [
+   {
+    "family": "Miller",
+    "given": "George A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1956,
+     3
+    ]
+   ]
+  },
+  "container-title": "Psychological Review",
+  "volume": "63",
+  "issue": "2",
+  "page": "81-97",
+  "publisher": "American Psychological Association (APA)",
+  "URL": "http://dx.doi.org/10.1037/h0043158"
+ }
+]

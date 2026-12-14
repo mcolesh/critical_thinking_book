@@ -1,0 +1,19 @@
+﻿PASS A: no field errors in PDF text
+PASS A: footnote numbers restart at 1 on every page  | {1: [1], 2: [1, 2, 3], 4: [1, 2], 5: [1, 2], 7: [1]}
+PASS A: all links resolve to precise targets  | []
+PASS A: PDF outline holds headings only (no internal IDs)  | 7 entries, 32 links
+PASS B: no field errors in PDF text
+PASS B: footnote numbers restart at 1 on every page  | {1: [1], 2: [1], 3: [1, 2], 4: [1], 5: [1, 2], 8: [1]}
+PASS B: all links resolve to precise targets  | []
+PASS B: PDF outline holds headings only (no internal IDs)  | 7 entries, 36 links
+PASS A-wordedit: no field errors in PDF text
+PASS A-wordedit: footnote numbers restart at 1 on every page  | {1: [1], 2: [1, 2, 3], 3: [1], 4: [1, 2], 7: [1]}
+PASS A-wordedit: all links resolve to precise targets  | []
+PASS A-wordedit: PDF outline holds headings only (no internal IDs)  | 7 entries, 32 links
+PASS A: chapter 2 restarts reference numbering ([1],[2],[3])  | מקורות ומראי מקום [1] Test Source Two (2003). Dummy reference for layout testing — not a real work. ↩1 ↩2 [2] Test Source One (2002). Dummy reference for layout testing — not a real work. ↩1 [3] Test 
+PASS A: figure numbering resets per chapter (איור 2.1)
+PASS B: inserted earlier source becomes [1] and others shift  | [('1', 'Zero'), ('2', 'One'), ('3', 'Two'), ('4', 'Three')]
+PASS A.docx is a valid Office zip
+PASS B.docx is a valid Office zip
+PASS A-wordedit.docx is a valid Office zip
+SUMMARY 18 / 18

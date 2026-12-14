@@ -1,0 +1,6 @@
+﻿גיבוי לפני עדכון Zotero (2026-12-13)
+config\  — CLAUDE.md, README.md, .claude\skills\book\SKILL.md, versions.py כפי שהיו לפני העדכון.
+book-1-state.zip — תוכן book\1 כפי שהיה לפני ההסבה (ריצה 000001-start בלבד).
+שחזור: העתק את קובצי config חזרה למקומם בשורש הפרויקט ובתיקייה .claude\skills\book.
+שחזור גרסה 1: סגור Word, שנה את שם book\1 הנוכחי (למשל book\1-after), וחלץ את book-1-state.zip אל book\.
+אין בגיבוי סיסמאות או מפתחות.

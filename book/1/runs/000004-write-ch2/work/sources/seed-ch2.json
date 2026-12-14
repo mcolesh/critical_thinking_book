@@ -1,0 +1,1447 @@
+{
+ "version": 1,
+ "collection_path": [
+  "CriticalThinking",
+  "גרסה 1",
+  "חלק א׳ — החשיבה האנושית: אופייה ומגבלותיה",
+  "פרק 01 — כיצד אנו חושבים?"
+ ],
+ "covers": [
+  "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md",
+  "runs/000003-write-ch1/work/manuscript/chapter01.book.txt",
+  "runs/000004-write-ch2/work/agents/01-evidence-ch02.md"
+ ],
+ "sources": [
+  {
+   "id": "simons1999",
+   "status": "Verified",
+   "read": "full",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1068/p281059"
+   }
+  },
+  {
+   "id": "loftus1974",
+   "status": "Verified",
+   "read": "full",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "L2",
+    "L4"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1016/S0022-5371(74)80011-3"
+   }
+  },
+  {
+   "id": "holmes2024",
+   "status": "Verified",
+   "read": "full",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "L3"
+   ],
+   "csl": {
+    "type": "paper-conference",
+    "title": "Does language shape memory? Revisiting Loftus and Palmer (1974)",
+    "author": [
+     {
+      "family": "Holmes"
+     },
+     {
+      "family": "Kassin"
+     },
+     {
+      "family": "Flusberg"
+     }
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024
+      ]
+     ]
+    },
+    "container-title": "Proceedings of the Annual Meeting of the Cognitive Science Society, 46",
+    "page": "5349-5355",
+    "URL": "https://escholarship.org/uc/item/0wk430xs"
+   }
+  },
+  {
+   "id": "cowan2001",
+   "status": "Verified",
+   "read": "full target article pp.87-102",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "W2"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1017/S0140525X01003922"
+   }
+  },
+  {
+   "id": "cowan2010",
+   "status": "Verified",
+   "read": "full",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "W2",
+    "W4"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1177/0963721409359277"
+   }
+  },
+  {
+   "id": "ophir2009",
+   "status": "Verified",
+   "read": "full",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "M4"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1073/pnas.0903620106"
+   }
+  },
+  {
+   "id": "uncapher2018",
+   "status": "Verified",
+   "read": "full (partial)",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "M5"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1073/pnas.1611612115"
+   }
+  },
+  {
+   "id": "lim2010",
+   "status": "Verified",
+   "read": "full (partial, Table 2)",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "F1"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1037/a0018883"
+   }
+  },
+  {
+   "id": "shields2016",
+   "status": "Verified",
+   "read": "full (partial)",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "F3"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1016/j.neubiorev.2016.06.038"
+   }
+  },
+  {
+   "id": "roetzel2019",
+   "status": "Verified",
+   "read": "full (partial)",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "O1",
+    "O2",
+    "O3"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1007/s40685-018-0069-z"
+   }
+  },
+  {
+   "id": "cowan2008",
+   "status": "Needs Review",
+   "read": "abstract",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "W1"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1016/S0079-6123(07)00020-9"
+   }
+  },
+  {
+   "id": "baddeley2012",
+   "status": "Needs Review",
+   "read": "abstract",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "W1"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1146/annurev-psych-120710-100422"
+   }
+  },
+  {
+   "id": "ma2014",
+   "status": "Needs Review",
+   "read": "abstract",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "W3"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1038/nn.3655"
+   }
+  },
+  {
+   "id": "oberauer2018",
+   "status": "Needs Review",
+   "read": "abstract",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "W2"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1037/bul0000153"
+   }
+  },
+  {
+   "id": "defockert2001",
+   "status": "Needs Review",
+   "read": "abstract",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "A10"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1126/science.1056496"
+   }
+  },
+  {
+   "id": "deneys2006",
+   "status": "Needs Review",
+   "read": "abstract",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "W5"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1111/j.1467-9280.2006.01723.x"
+   }
+  },
+  {
+   "id": "drew2013",
+   "status": "Needs Review",
+   "read": "abstract",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "A5"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1177/0956797613479386"
+   }
+  },
+  {
+   "id": "simons2010",
+   "status": "Needs Review",
+   "read": "abstract",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "A6"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1068/i0386"
+   }
+  },
+  {
+   "id": "kreitz2015",
+   "status": "Needs Review",
+   "read": "abstract",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "A7"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1371/journal.pone.0134675"
+   }
+  },
+  {
+   "id": "simons2024",
+   "status": "Needs Review",
+   "read": "abstract",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "A7"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.3758/s13423-023-02431-x"
+   }
+  },
+  {
+   "id": "strayer2001",
+   "status": "Needs Review",
+   "read": "abstract",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "A8",
+    "M6"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1111/1467-9280.00386"
+   }
+  },
+  {
+   "id": "loftus2005",
+   "status": "Needs Review",
+   "read": "abstract",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "L5"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1101/lm.94705"
+   }
+  },
+  {
+   "id": "murre2015",
+   "status": "Needs Review",
+   "read": "abstract",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "L1"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1371/journal.pone.0120644"
+   }
+  },
+  {
+   "id": "monsell2003",
+   "status": "Needs Review",
+   "read": "abstract",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "M1"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1016/S1364-6613(03)00028-7"
+   }
+  },
+  {
+   "id": "rubinstein2001",
+   "status": "Needs Review",
+   "read": "abstract",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "M2"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1037/0096-1523.27.4.763"
+   }
+  },
+  {
+   "id": "kiesel2010",
+   "status": "Needs Review",
+   "read": "abstract",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "M1"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1037/a0019842"
+   }
+  },
+  {
+   "id": "wiradhany2017",
+   "status": "Needs Review",
+   "read": "abstract",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "M5"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.3758/s13414-017-1408-4"
+   }
+  },
+  {
+   "id": "lowe2017",
+   "status": "Needs Review",
+   "read": "abstract",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "F2"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1016/j.neubiorev.2017.07.010"
+   }
+  },
+  {
+   "id": "shields2017",
+   "status": "Needs Review",
+   "read": "abstract",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "F4"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1037/bul0000100"
+   }
+  },
+  {
+   "id": "starcke2016",
+   "status": "Needs Review",
+   "read": "abstract",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "F5"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1037/bul0000060"
+   }
+  },
+  {
+   "id": "arnold2023",
+   "status": "Needs Review",
+   "read": "abstract",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "O4"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.3389/fpsyg.2023.1122200"
+   }
+  },
+  {
+   "id": "eppler2004",
+   "status": "Candidate",
+   "read": "metadata only",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "O1"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1080/01972240490507974"
+   }
+  },
+  {
+   "id": "hyman2010",
+   "status": "Candidate",
+   "read": "metadata only",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "A9"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1002/acp.1638"
+   }
+  },
+  {
+   "id": "raghunath2021",
+   "status": "Candidate",
+   "read": "metadata only",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "L3"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1177/1071181321651302"
+   }
+  },
+  {
+   "id": "odonnell2025",
+   "status": "Candidate",
+   "read": "metadata only",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "L6"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1111/lcrp.12242"
+   }
+  },
+  {
+   "id": "blank2014",
+   "status": "Candidate",
+   "read": "metadata only",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "L5"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1016/j.jarmac.2014.03.005"
+   }
+  },
+  {
+   "id": "sweller1988",
+   "status": "Candidate",
+   "read": "metadata only",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "W6"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1207/s15516709cog1202_4"
+   }
+  },
+  {
+   "id": "scheibehenne2010",
+   "status": "Candidate",
+   "read": "metadata only",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "W7"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1086/651235"
+   }
+  },
+  {
+   "id": "miller1956",
+   "status": "Candidate",
+   "read": "metadata only",
+   "chapters": [
+    2
+   ],
+   "claims": [
+    "W2"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1037/h0043158"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "id": "B1",
+   "chapter": 1,
+   "sources": [
+    "connors2015"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#B1"
+  },
+  {
+   "id": "B2",
+   "chapter": 1,
+   "sources": [
+    "connors2015"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#B2"
+  },
+  {
+   "id": "B3",
+   "chapter": 1,
+   "sources": [
+    "hasson2005",
+    "gilbert1991",
+    "gilbert1993",
+    "nadarevic2019"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#B3"
+  },
+  {
+   "id": "B4",
+   "chapter": 1,
+   "sources": [
+    "ecker2022"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#B4"
+  },
+  {
+   "id": "B5",
+   "chapter": 1,
+   "sources": [
+    "wood2019"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#B5"
+  },
+  {
+   "id": "D1",
+   "chapter": 1,
+   "sources": [
+    "evans2013"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#D1"
+  },
+  {
+   "id": "D2",
+   "chapter": 1,
+   "sources": [
+    "evans2013"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#D2"
+  },
+  {
+   "id": "D3",
+   "chapter": 1,
+   "sources": [
+    "evans2013",
+    "deneys2023",
+    "bago2019"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#D3"
+  },
+  {
+   "id": "D4",
+   "chapter": 1,
+   "sources": [
+    "evans2013"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#D4"
+  },
+  {
+   "id": "D5",
+   "chapter": 1,
+   "sources": [
+    "evans2013",
+    "keren2009",
+    "kruglanski2011",
+    "melnikoff2018",
+    "pennycook2018"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#D5"
+  },
+  {
+   "id": "D6",
+   "chapter": 1,
+   "sources": [
+    "evans2013",
+    "deneys2023",
+    "pennycook2015"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#D6"
+  },
+  {
+   "id": "E1",
+   "chapter": 1,
+   "sources": [
+    "lerner2015"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#E1"
+  },
+  {
+   "id": "E2",
+   "chapter": 1,
+   "sources": [
+    "finucane2000"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#E2"
+  },
+  {
+   "id": "E3",
+   "chapter": 1,
+   "sources": [
+    "dunn2006",
+    "maia2004"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#E3"
+  },
+  {
+   "id": "E4",
+   "chapter": 1,
+   "sources": [
+    "thompson2011"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#E4"
+  },
+  {
+   "id": "E5",
+   "chapter": 1,
+   "sources": [
+    "deneys2013"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#E5"
+  },
+  {
+   "id": "E6",
+   "chapter": 1,
+   "sources": [
+    "evans2013"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#E6"
+  },
+  {
+   "id": "E7",
+   "chapter": 1,
+   "sources": [
+    "evans2013"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#E7"
+  },
+  {
+   "id": "E8",
+   "chapter": 1,
+   "sources": [
+    "evans2013",
+    "kahneman2011"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#E8"
+  },
+  {
+   "id": "K1",
+   "chapter": 1,
+   "sources": [
+    "kahneman2011"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#K1"
+  },
+  {
+   "id": "K2",
+   "chapter": 1,
+   "sources": [
+    "evans2013",
+    "kahneman2011"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#K2"
+  },
+  {
+   "id": "K3",
+   "chapter": 1,
+   "sources": [
+    "evans2013",
+    "kahneman2011",
+    "frederick2005"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#K3"
+  },
+  {
+   "id": "K4",
+   "chapter": 1,
+   "sources": [
+    "evans2013"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#K4"
+  },
+  {
+   "id": "K5",
+   "chapter": 1,
+   "sources": [
+    "hagger2016",
+    "vohs2021",
+    "glockner2016"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#K5"
+  },
+  {
+   "id": "K6",
+   "chapter": 1,
+   "sources": [
+    "kahneman2011"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#K6"
+  },
+  {
+   "id": "P1",
+   "chapter": 1,
+   "sources": [
+    "delange2018",
+    "kersten2004"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#P1"
+  },
+  {
+   "id": "P2",
+   "chapter": 1,
+   "sources": [
+    "delange2018"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#P2"
+  },
+  {
+   "id": "P3",
+   "chapter": 1,
+   "sources": [
+    "walsh2020",
+    "clark2013"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#P3"
+  },
+  {
+   "id": "P4",
+   "chapter": 1,
+   "sources": [
+    "firestone2016"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#P4"
+  },
+  {
+   "id": "P5",
+   "chapter": 1,
+   "sources": [
+    "kahneman2011"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#P5"
+  },
+  {
+   "id": "P6",
+   "chapter": 1,
+   "sources": [
+    "henrich2010"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#P6"
+  },
+  {
+   "id": "R1",
+   "chapter": 1,
+   "sources": [
+    "evans2013",
+    "stanovich2011"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#R1"
+  },
+  {
+   "id": "R2",
+   "chapter": 1,
+   "sources": [
+    "stanovichwest2014",
+    "stanovichwest2008"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#R2"
+  },
+  {
+   "id": "R3",
+   "chapter": 1,
+   "sources": [
+    "burgoyne2021"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#R3"
+  },
+  {
+   "id": "R4",
+   "chapter": 1,
+   "sources": [
+    "toplak2011"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#R4"
+  },
+  {
+   "id": "R5",
+   "chapter": 1,
+   "sources": [
+    "bruine2007"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#R5"
+  },
+  {
+   "id": "R6",
+   "chapter": 1,
+   "sources": [
+    "makay2019",
+    "stanovich1993"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#R6"
+  },
+  {
+   "id": "R7",
+   "chapter": 1,
+   "sources": [
+    "makay2019",
+    "stanovich2016"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#R7"
+  },
+  {
+   "id": "R8",
+   "chapter": 1,
+   "sources": [
+    "frederick2005",
+    "sinayev2015"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#R8"
+  },
+  {
+   "id": "S1",
+   "chapter": 1,
+   "sources": [
+    "sep_bounded",
+    "simon1955"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#S1"
+  },
+  {
+   "id": "S2",
+   "chapter": 1,
+   "sources": [
+    "sep_bounded",
+    "simon1956"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#S2"
+  },
+  {
+   "id": "S3",
+   "chapter": 1,
+   "sources": [
+    "sep_bounded",
+    "simon1957"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#S3"
+  },
+  {
+   "id": "S5",
+   "chapter": 1,
+   "sources": [
+    "simon1990"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#S5"
+  },
+  {
+   "id": "S6",
+   "chapter": 1,
+   "sources": [
+    "sep_bounded"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#S6"
+  },
+  {
+   "id": "S7",
+   "chapter": 1,
+   "sources": [
+    "claassen2025"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#S7"
+  },
+  {
+   "id": "X2",
+   "chapter": 1,
+   "sources": [
+    "frederick2005"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#X2"
+  },
+  {
+   "id": "X3",
+   "chapter": 1,
+   "sources": [
+    "frederick2005",
+    "bago2019"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#X3"
+  },
+  {
+   "id": "X4",
+   "chapter": 1,
+   "sources": [
+    "frederick2005"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#X4"
+  },
+  {
+   "id": "X5",
+   "chapter": 1,
+   "sources": [
+    "frederick2005",
+    "meyer2018"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#X5"
+  },
+  {
+   "id": "X6",
+   "chapter": 1,
+   "sources": [
+    "meyer2018",
+    "bialek2018"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#X6"
+  },
+  {
+   "id": "X7",
+   "chapter": 1,
+   "sources": [
+    "meyer2023"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#X7"
+  },
+  {
+   "id": "ch2:A1",
+   "chapter": 2,
+   "sources": [
+    "simons1999"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#A1"
+  },
+  {
+   "id": "ch2:A2",
+   "chapter": 2,
+   "sources": [
+    "simons1999"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#A2"
+  },
+  {
+   "id": "ch2:A3",
+   "chapter": 2,
+   "sources": [
+    "simons1999"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#A3"
+  },
+  {
+   "id": "ch2:A4",
+   "chapter": 2,
+   "sources": [
+    "simons1999"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#A4"
+  },
+  {
+   "id": "ch2:L2",
+   "chapter": 2,
+   "sources": [
+    "loftus1974"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#L2"
+  },
+  {
+   "id": "ch2:L4",
+   "chapter": 2,
+   "sources": [
+    "loftus1974"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#L4"
+  },
+  {
+   "id": "ch2:L3",
+   "chapter": 2,
+   "sources": [
+    "holmes2024"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#L3"
+  },
+  {
+   "id": "ch2:W2",
+   "chapter": 2,
+   "sources": [
+    "cowan2001"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#W2"
+  },
+  {
+   "id": "ch2:W2",
+   "chapter": 2,
+   "sources": [
+    "cowan2010"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#W2"
+  },
+  {
+   "id": "ch2:W4",
+   "chapter": 2,
+   "sources": [
+    "cowan2010"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#W4"
+  },
+  {
+   "id": "ch2:M4",
+   "chapter": 2,
+   "sources": [
+    "ophir2009"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#M4"
+  },
+  {
+   "id": "ch2:M5",
+   "chapter": 2,
+   "sources": [
+    "uncapher2018"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#M5"
+  },
+  {
+   "id": "ch2:F1",
+   "chapter": 2,
+   "sources": [
+    "lim2010"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#F1"
+  },
+  {
+   "id": "ch2:F3",
+   "chapter": 2,
+   "sources": [
+    "shields2016"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#F3"
+  },
+  {
+   "id": "ch2:O1",
+   "chapter": 2,
+   "sources": [
+    "roetzel2019"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#O1"
+  },
+  {
+   "id": "ch2:O2",
+   "chapter": 2,
+   "sources": [
+    "roetzel2019"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#O2"
+  },
+  {
+   "id": "ch2:O3",
+   "chapter": 2,
+   "sources": [
+    "roetzel2019"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#O3"
+  },
+  {
+   "id": "ch2:W1",
+   "chapter": 2,
+   "sources": [
+    "cowan2008"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#W1"
+  },
+  {
+   "id": "ch2:W1",
+   "chapter": 2,
+   "sources": [
+    "baddeley2012"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#W1"
+  },
+  {
+   "id": "ch2:W3",
+   "chapter": 2,
+   "sources": [
+    "ma2014"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#W3"
+  },
+  {
+   "id": "ch2:W2",
+   "chapter": 2,
+   "sources": [
+    "oberauer2018"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#W2"
+  },
+  {
+   "id": "ch2:A10",
+   "chapter": 2,
+   "sources": [
+    "defockert2001"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#A10"
+  },
+  {
+   "id": "ch2:W5",
+   "chapter": 2,
+   "sources": [
+    "deneys2006"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#W5"
+  },
+  {
+   "id": "ch2:A5",
+   "chapter": 2,
+   "sources": [
+    "drew2013"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#A5"
+  },
+  {
+   "id": "ch2:A6",
+   "chapter": 2,
+   "sources": [
+    "simons2010"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#A6"
+  },
+  {
+   "id": "ch2:A7",
+   "chapter": 2,
+   "sources": [
+    "kreitz2015"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#A7"
+  },
+  {
+   "id": "ch2:A7",
+   "chapter": 2,
+   "sources": [
+    "simons2024"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#A7"
+  },
+  {
+   "id": "ch2:A8",
+   "chapter": 2,
+   "sources": [
+    "strayer2001"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#A8"
+  },
+  {
+   "id": "ch2:M6",
+   "chapter": 2,
+   "sources": [
+    "strayer2001"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#M6"
+  },
+  {
+   "id": "ch2:L5",
+   "chapter": 2,
+   "sources": [
+    "loftus2005"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#L5"
+  },
+  {
+   "id": "ch2:L1",
+   "chapter": 2,
+   "sources": [
+    "murre2015"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#L1"
+  },
+  {
+   "id": "ch2:M1",
+   "chapter": 2,
+   "sources": [
+    "monsell2003"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#M1"
+  },
+  {
+   "id": "ch2:M2",
+   "chapter": 2,
+   "sources": [
+    "rubinstein2001"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#M2"
+  },
+  {
+   "id": "ch2:M1",
+   "chapter": 2,
+   "sources": [
+    "kiesel2010"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#M1"
+  },
+  {
+   "id": "ch2:M5",
+   "chapter": 2,
+   "sources": [
+    "wiradhany2017"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#M5"
+  },
+  {
+   "id": "ch2:F2",
+   "chapter": 2,
+   "sources": [
+    "lowe2017"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#F2"
+  },
+  {
+   "id": "ch2:F4",
+   "chapter": 2,
+   "sources": [
+    "shields2017"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#F4"
+  },
+  {
+   "id": "ch2:F5",
+   "chapter": 2,
+   "sources": [
+    "starcke2016"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#F5"
+  },
+  {
+   "id": "ch2:O4",
+   "chapter": 2,
+   "sources": [
+    "arnold2023"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#O4"
+  },
+  {
+   "id": "ch2:O1",
+   "chapter": 2,
+   "sources": [
+    "eppler2004"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#O1"
+  },
+  {
+   "id": "ch2:A9",
+   "chapter": 2,
+   "sources": [
+    "hyman2010"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#A9"
+  },
+  {
+   "id": "ch2:L3",
+   "chapter": 2,
+   "sources": [
+    "raghunath2021"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#L3"
+  },
+  {
+   "id": "ch2:L6",
+   "chapter": 2,
+   "sources": [
+    "odonnell2025"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#L6"
+  },
+  {
+   "id": "ch2:L5",
+   "chapter": 2,
+   "sources": [
+    "blank2014"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#L5"
+  },
+  {
+   "id": "ch2:W6",
+   "chapter": 2,
+   "sources": [
+    "sweller1988"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#W6"
+  },
+  {
+   "id": "ch2:W7",
+   "chapter": 2,
+   "sources": [
+    "scheibehenne2010"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#W7"
+  },
+  {
+   "id": "ch2:W2",
+   "chapter": 2,
+   "sources": [
+    "miller1956"
+   ],
+   "map": "runs/000004-write-ch2/work/agents/01-evidence-ch02.md#W2"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+source_id,status,read,doi,zotero_library_type,zotero_library_id,zotero_item_key,sync
+evans2013,Verified,full,10.1177/1745691612460685,,,,pending
+kahneman2011,Verified,"sections pp.19-30,44-47 (FSG 2011)",,,,,pending
+frederick2005,Verified,"full pp.25-30, table 4",10.1257/089533005775196732,,,,pending
+meyer2018,Verified,"abstract, intro, appendices",10.1017/s1930297500007683,,,,pending
+delange2018,Verified,"accepted manuscript: abstract, section 1, captions",10.1016/j.tics.2018.06.002,,,,pending
+finucane2000,Verified,"abstract, method",,,,,pending
+dunn2006,Verified,"accepted manuscript: abstract, intro, conclusion",10.1016/j.neubiorev.2005.07.001,,,,pending
+burgoyne2021,Verified,"abstract, intro (online first; final volume unverified)",10.1080/13546783.2021.2008003,,,,pending
+henrich2010,Verified,preprint: Muller-Lyer section,,,,,pending
+connors2015,Verified,full page via retrieval tool,10.3389/fpsyg.2014.01588,,,,pending
+sep_bounded,Verified,first half of entry via retrieval tool,,,,,pending
+stanovichwest2014,Verified,full page via retrieval tool,,,,,pending
+makay2019,Verified,full page via retrieval tool,10.3389/fpsyg.2019.01889,,,,pending
+sinayev2015,Verified,full page via retrieval tool,10.3389/fpsyg.2015.00532,,,,pending
+deneys2023,Needs Review,abstract/metadata/secondary only,10.1017/s0140525x2200142x,,,,local-only
+toplak2011,Needs Review,abstract/metadata/secondary only,10.3758/s13421-011-0104-1,,,,local-only
+bruine2007,Needs Review,abstract/metadata/secondary only,10.1037/0022-3514.92.5.938,,,,local-only
+stanovich1993,Needs Review,abstract/metadata/secondary only,10.1177/002221949302600803,,,,local-only
+lerner2015,Needs Review,abstract/metadata/secondary only,10.1146/annurev-psych-010213-115043,,,,local-only
+maia2004,Needs Review,abstract/metadata/secondary only,10.1073/pnas.0406666101,,,,local-only
+hasson2005,Needs Review,abstract/metadata/secondary only,10.1111/j.0956-7976.2005.01576.x,,,,local-only
+firestone2016,Needs Review,abstract/metadata/secondary only,10.1017/s0140525x15000965,,,,local-only
+walsh2020,Needs Review,abstract/metadata/secondary only,10.1111/nyas.14321,,,,local-only
+kersten2004,Needs Review,abstract/metadata/secondary only,10.1146/annurev.psych.55.090902.142005,,,,local-only
+keren2009,Needs Review,abstract/metadata/secondary only,10.1111/j.1745-6924.2009.01164.x,,,,local-only
+hagger2016,Needs Review,abstract/metadata/secondary only,10.1177/1745691616652873,,,,local-only
+vohs2021,Needs Review,abstract/metadata/secondary only,10.1177/0956797621989733,,,,local-only
+simon1955,Needs Review,abstract/metadata/secondary only,10.2307/1884852,,,,local-only
+simon1956,Needs Review,abstract/metadata/secondary only,10.1037/h0042769,,,,local-only
+gilbert1991,Needs Review,abstract/metadata/secondary only,10.1037/0003-066x.46.2.107,,,,local-only
+gilbert1993,Needs Review,abstract/metadata/secondary only,10.1037/0022-3514.65.2.221,,,,local-only
+nadarevic2019,Needs Review,abstract/metadata/secondary only,10.3758/s13421-019-00940-6,,,,local-only
+kruglanski2011,Needs Review,abstract/metadata/secondary only,10.1037/a0020762,,,,local-only
+melnikoff2018,Needs Review,abstract/metadata/secondary only,10.1016/j.tics.2018.02.001,,,,local-only
+pennycook2018,Needs Review,abstract/metadata/secondary only,10.1016/j.tics.2018.04.008,,,,local-only
+pennycook2015,Needs Review,abstract/metadata/secondary only,10.1016/j.cogpsych.2015.05.001,,,,local-only
+clark2013,Needs Review,abstract/metadata/secondary only,10.1017/s0140525x12000477,,,,local-only
+thompson2011,Needs Review,abstract/metadata/secondary only,10.1016/j.cogpsych.2011.06.001,,,,local-only
+bago2019,Needs Review,abstract/metadata/secondary only,10.1080/13546783.2018.1507949,,,,local-only
+deneys2013,Needs Review,abstract/metadata/secondary only,10.3758/s13423-013-0384-5,,,,local-only
+stanovichwest2008,Needs Review,abstract/metadata/secondary only,10.1037/0022-3514.94.4.672,,,,local-only
+ecker2022,Needs Review,abstract/metadata/secondary only,10.1038/s44159-021-00006-y,,,,local-only
+bialek2018,Needs Review,abstract/metadata/secondary only,10.3758/s13428-017-0963-x,,,,local-only
+stanovich2011,Needs Review,publisher catalogue only,,,,,local-only
+stanovich2016,Needs Review,catalogue only,,,,,local-only
+glockner2016,Needs Review,secondary only,,,,,local-only
+meyer2023,Candidate,secondary only,10.1016/j.cognition.2023.105380,,,,local-only
+wood2019,Candidate,metadata only - claim not verified,10.1007/s11109-018-9443-y,,,,local-only
+claassen2025,Rejected,"press release only - claim unsupported, do not use",10.1016/j.appet.2025.107928,,,,local-only
+simon1957,Candidate,via SEP only,,,,,local-only
+simon1990,Candidate,not verified,,,,,local-only

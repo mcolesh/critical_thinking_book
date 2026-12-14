@@ -1,0 +1,40 @@
+source_id,status,read,doi,zotero_library_type,zotero_library_id,zotero_item_key,sync
+simons1999,Verified,full,10.1068/p281059,,,,pending
+loftus1974,Verified,full,10.1016/s0022-5371(74)80011-3,,,,pending
+holmes2024,Verified,full,,,,,pending
+cowan2001,Verified,full target article pp.87-102,10.1017/s0140525x01003922,,,,pending
+cowan2010,Verified,full,10.1177/0963721409359277,,,,pending
+ophir2009,Verified,full,10.1073/pnas.0903620106,,,,pending
+uncapher2018,Verified,full (partial),10.1073/pnas.1611612115,,,,pending
+lim2010,Verified,"full (partial, Table 2)",10.1037/a0018883,,,,pending
+shields2016,Verified,full (partial),10.1016/j.neubiorev.2016.06.038,,,,pending
+roetzel2019,Verified,full (partial),10.1007/s40685-018-0069-z,,,,pending
+cowan2008,Needs Review,abstract,10.1016/s0079-6123(07)00020-9,,,,local-only
+baddeley2012,Needs Review,abstract,10.1146/annurev-psych-120710-100422,,,,local-only
+ma2014,Needs Review,abstract,10.1038/nn.3655,,,,local-only
+oberauer2018,Needs Review,abstract,10.1037/bul0000153,,,,local-only
+defockert2001,Needs Review,abstract,10.1126/science.1056496,,,,local-only
+deneys2006,Needs Review,abstract,10.1111/j.1467-9280.2006.01723.x,,,,local-only
+drew2013,Needs Review,abstract,10.1177/0956797613479386,,,,local-only
+simons2010,Needs Review,abstract,10.1068/i0386,,,,local-only
+kreitz2015,Needs Review,abstract,10.1371/journal.pone.0134675,,,,local-only
+simons2024,Needs Review,abstract,10.3758/s13423-023-02431-x,,,,local-only
+strayer2001,Needs Review,abstract,10.1111/1467-9280.00386,,,,local-only
+loftus2005,Needs Review,abstract,10.1101/lm.94705,,,,local-only
+murre2015,Needs Review,abstract,10.1371/journal.pone.0120644,,,,local-only
+monsell2003,Needs Review,abstract,10.1016/s1364-6613(03)00028-7,,,,local-only
+rubinstein2001,Needs Review,abstract,10.1037/0096-1523.27.4.763,,,,local-only
+kiesel2010,Needs Review,abstract,10.1037/a0019842,,,,local-only
+wiradhany2017,Needs Review,abstract,10.3758/s13414-017-1408-4,,,,local-only
+lowe2017,Needs Review,abstract,10.1016/j.neubiorev.2017.07.010,,,,local-only
+shields2017,Needs Review,abstract,10.1037/bul0000100,,,,local-only
+starcke2016,Needs Review,abstract,10.1037/bul0000060,,,,local-only
+arnold2023,Needs Review,abstract,10.3389/fpsyg.2023.1122200,,,,local-only
+eppler2004,Candidate,metadata only,10.1080/01972240490507974,,,,local-only
+hyman2010,Candidate,metadata only,10.1002/acp.1638,,,,local-only
+raghunath2021,Candidate,metadata only,10.1177/1071181321651302,,,,local-only
+odonnell2025,Candidate,metadata only,10.1111/lcrp.12242,,,,local-only
+blank2014,Candidate,metadata only,10.1037/h0101798,,,,local-only
+sweller1988,Candidate,metadata only,10.1207/s15516709cog1202_4,,,,local-only
+scheibehenne2010,Candidate,metadata only,10.1086/651235,,,,local-only
+miller1956,Candidate,metadata only,10.1037/h0043158,,,,local-only

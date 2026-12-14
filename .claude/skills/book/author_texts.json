@@ -1,0 +1,10 @@
+{
+ "_note": "Author's own wording (protected). Supplied by the author on 2026-12-13; replaces the template's 'איך לקרוא את הספר' paragraphs in every book build. Do not edit without explicit author consent.",
+ "how_to_read": {
+  "heading": "איך לקרוא את הספר",
+  "paragraphs": [
+   "הספר בנוי משלושה חלקים, וכל אחד מהם נשען על קודמו: הבסיס המדעי, הבסיס המתודולוגי והבסיס היישומי. כדאי לקרוא אותם לפי הסדר, ואחר כך לחזור לכל פרק לפי הצורך.",
+   "לאורך הספר ילוו אותנו בני משפחת לב. בכל פרק ננתח מקרה שקרה לאחד מהם. נסיק תובנות ונתהה באילו מצבים נוכל ליישם את הנלמד. נסיים בדף תרגול לצורך הטמעת מסרי הפרק."
+  ]
+ }
+}

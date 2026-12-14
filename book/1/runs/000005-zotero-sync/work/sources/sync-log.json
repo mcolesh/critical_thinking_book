@@ -1,0 +1,468 @@
+{
+ "collections_created": [
+  "גרסה 1",
+  "חלק א׳ — החשיבה האנושית: אופייה ומגבלותיה",
+  "פרק 01 — כיצד אנו חושבים?",
+  "פרק 02 — גבולות החשיבה האנושית",
+  "פרק 03 — המוח החסכוני",
+  "פרק 04 — אשליית הידיעה",
+  "פרק 05 — כשהרצון מכוון את החשיבה",
+  "פרק 06 — האדם כיצור חברתי",
+  "פרק 07 — מה שחסר לנו כדי לחשוב היטב",
+  "פרק 08 — האם אפשר ללמוד לחשוב אחרת?",
+  "פרק 09 — התמורות של חשיבה ביקורתית",
+  "חלק ב׳ — פיתוח והטמעה של חשיבה ביקורתית",
+  "פרק 10 — מחשיבה אינטואיטיבית לחשיבה ביקורתית",
+  "פרק 11 — האנטומיה של החשיבה",
+  "פרק 12 — מה הופך חשיבה לאיכותית?",
+  "פרק 13 — אמנות שאילת השאלות",
+  "פרק 14 — מן המידע אל הראיות",
+  "פרק 15 — שפה, לוגיקה ואמנות הטיעון",
+  "פרק 16 — מעבר להסבר הראשון",
+  "פרק 17 — לחשוב בתנאי אי־ודאות",
+  "פרק 18 — מבעיה להחלטה",
+  "פרק 19 — לחשוב על החשיבה",
+  "פרק 20 — ממיומנות לטבע שני",
+  "פרק 21 — דמותו של החושב הביקורתי",
+  "חלק ג׳ — חשיבה ביקורתית בעידן המידע והבינה המלאכותית",
+  "פרק 22 — ממידע לידע",
+  "פרק 23 — מנתונים לתובנות",
+  "פרק 24 — להכיר את השותף הדיגיטלי",
+  "פרק 25 — מי חושב על מה?",
+  "פרק 26 — לחשוב עם הבינה",
+  "פרק 27 — ללמוד ולהתפתח בעזרת הבינה",
+  "פרק 28 — לעבוד מהר בלי לוותר על איכות"
+ ],
+ "items": [
+  {
+   "id": "evans2013",
+   "action": "created",
+   "item_key": "RDQ4DIT4",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "kahneman2011",
+   "action": "created",
+   "item_key": "4SWD6KI5",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "frederick2005",
+   "action": "created",
+   "item_key": "5ZSFDE5E",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "meyer2018",
+   "action": "created",
+   "item_key": "EX4EQXSX",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "delange2018",
+   "action": "created",
+   "item_key": "9FQAKITA",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "finucane2000",
+   "action": "created",
+   "item_key": "FHSIE7HU",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "dunn2006",
+   "action": "created",
+   "item_key": "2HX8HVW2",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "burgoyne2021",
+   "action": "created",
+   "item_key": "VWTBIW4E",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "connors2015",
+   "action": "created",
+   "item_key": "29K6V8PE",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "sep_bounded",
+   "action": "created",
+   "item_key": "UF3DVQPD",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "stanovichwest2014",
+   "action": "created",
+   "item_key": "PUSJHB6M",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "lerner2015",
+   "action": "created",
+   "item_key": "W47R928T",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "firestone2016",
+   "action": "created",
+   "item_key": "RHGUSS9W",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "kersten2004",
+   "action": "created",
+   "item_key": "RHRXVKZR",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "keren2009",
+   "action": "created",
+   "item_key": "75BA5DJA",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "simon1955",
+   "action": "created",
+   "item_key": "UJ8RSMNP",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "melnikoff2018",
+   "action": "created",
+   "item_key": "GKWZE5JM",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "bago2019",
+   "action": "created",
+   "item_key": "M2GNPUCT",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "ecker2022",
+   "action": "created",
+   "item_key": "N6793DWZ",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "simons1999",
+   "action": "created",
+   "item_key": "UUAME4JH",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "loftus1974",
+   "action": "created",
+   "item_key": "HSA4Z92W",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "holmes2024",
+   "action": "created",
+   "item_key": "9RDTE8PG",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "cowan2001",
+   "action": "created",
+   "item_key": "MRTT9ACF",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "cowan2010",
+   "action": "created",
+   "item_key": "SBQVGBWJ",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "ophir2009",
+   "action": "created",
+   "item_key": "RCA37WB5",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "uncapher2018",
+   "action": "created",
+   "item_key": "RAVHHGHK",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "lim2010",
+   "action": "created",
+   "item_key": "UXUS245M",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "shields2016",
+   "action": "created",
+   "item_key": "4GKNV3ER",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "roetzel2019",
+   "action": "created",
+   "item_key": "ETRJW7RE",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "ma2014",
+   "action": "created",
+   "item_key": "MUPQ8B4U",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "defockert2001",
+   "action": "created",
+   "item_key": "MKSNTIEZ",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "deneys2006",
+   "action": "created",
+   "item_key": "3B3CE7R9",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "drew2013",
+   "action": "created",
+   "item_key": "S4HC23ZM",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "kreitz2015",
+   "action": "created",
+   "item_key": "W3XQ886F",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "simons2024",
+   "action": "created",
+   "item_key": "IJHZNG4Q",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "strayer2001",
+   "action": "created",
+   "item_key": "XZC4P7D5",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "loftus2005",
+   "action": "created",
+   "item_key": "NRFDHHCK",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "murre2015",
+   "action": "created",
+   "item_key": "QGV2AMQV",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "monsell2003",
+   "action": "created",
+   "item_key": "MD42S8ZZ",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "rubinstein2001",
+   "action": "created",
+   "item_key": "EJGVQSVR",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "kiesel2010",
+   "action": "created",
+   "item_key": "AE8SZ654",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "lowe2017",
+   "action": "created",
+   "item_key": "B8USPH87",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  },
+  {
+   "id": "shields2017",
+   "action": "created",
+   "item_key": "MUZPIJVU",
+   "collections": 1,
+   "tags": [
+    "Needs Review",
+    "Cited"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+  "_note": "Author's explicit style decisions (2026-12-13). Applied by build_docx.py to every output package; the template file itself is never modified.",
+  "hebrew_body_font": {"from": "David", "to": "FrankRuehl"},
+  "style_colors": {"Subtitle": "B45F28"},
+  "toc_levels": "1-3"
+}

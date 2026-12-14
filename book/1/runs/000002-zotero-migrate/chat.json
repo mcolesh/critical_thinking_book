@@ -1,0 +1,26 @@
+{
+  "messages": [
+    {
+      "who": "author",
+      "at": "2026-12-13T12:47",
+      "text": "בצע במלואו את `Claude-Book-Zotero-Prompt.md`. עדכן את ה־Skills, הסקריפטים והתיעוד, החל על גרסה 1, והטמע את ההנחיות בקובצי הפרויקט. בסוף: בדיקות ודוח ביצוע."
+    },
+    {
+      "who": "author",
+      "at": "2026-12-13T12:48",
+      "text": "השתמש באוסף הקיים **CriticalThinking** ב־Zotero. ב־output יהיו רק תוצרים סופיים."
+    },
+    {
+      "who": "claude",
+      "at": "2026-12-13T13:05",
+      "text": "**Zotero הוטמע בפרויקט:**\n- פקודות חדשות: `/book zotero check / migrate / sync / audit`. הכללים נכתבו ב־CLAUDE.md, ב־SKILL.md וב־README.\n- נבנה מרשם מקורות לגרסה 1 מתוך מפת הראיות של פרק 1: 51 מקורות ו־51 טענות.\n- תכנית אוספים: CriticalThinking › גרסה 1 › חלקים › פרקים.\n- ב־Zotero עצמו לא נכתב דבר, כי עדיין לא הוגדר מפתח API.\n- הבדיקות האוטומטיות עוברות.",
+      "files": [
+        "work/sources/sources.json",
+        "work/sources/pending-sync.md"
+      ]
+    }
+  ],
+  "version": 1,
+  "run": "000002-zotero-migrate",
+  "title": "Zotero: הטמעה ומרשם מקורות"
+}

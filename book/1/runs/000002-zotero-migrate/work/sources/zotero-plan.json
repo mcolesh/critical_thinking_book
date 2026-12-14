@@ -1,0 +1,81 @@
+{
+ "structure": {
+  "root": "CriticalThinking",
+  "version": "גרסה 1",
+  "parts": [
+   {
+    "name": "חלק א׳ — החשיבה האנושית: אופייה ומגבלותיה",
+    "chapters": [
+     "פרק 01 — כיצד אנו חושבים?",
+     "פרק 02 — גבולות החשיבה האנושית",
+     "פרק 03 — המוח החסכוני",
+     "פרק 04 — אשליית הידיעה",
+     "פרק 05 — כשהרצון מכוון את החשיבה",
+     "פרק 06 — האדם כיצור חברתי",
+     "פרק 07 — מה שחסר לנו כדי לחשוב היטב",
+     "פרק 08 — האם אפשר ללמוד לחשוב אחרת?",
+     "פרק 09 — התמורות של חשיבה ביקורתית"
+    ]
+   },
+   {
+    "name": "חלק ב׳ — פיתוח והטמעה של חשיבה ביקורתית",
+    "chapters": [
+     "פרק 10 — מחשיבה אינטואיטיבית לחשיבה ביקורתית",
+     "פרק 11 — האנטומיה של החשיבה",
+     "פרק 12 — מה הופך חשיבה לאיכותית?",
+     "פרק 13 — אמנות שאילת השאלות",
+     "פרק 14 — מן המידע אל הראיות",
+     "פרק 15 — שפה, לוגיקה ואמנות הטיעון",
+     "פרק 16 — מעבר להסבר הראשון",
+     "פרק 17 — לחשוב בתנאי אי־ודאות",
+     "פרק 18 — מבעיה להחלטה",
+     "פרק 19 — לחשוב על החשיבה",
+     "פרק 20 — ממיומנות לטבע שני",
+     "פרק 21 — דמותו של החושב הביקורתי"
+    ]
+   },
+   {
+    "name": "חלק ג׳ — חשיבה ביקורתית בעידן המידע והבינה המלאכותית",
+    "chapters": [
+     "פרק 22 — ממידע לידע",
+     "פרק 23 — מנתונים לתובנות",
+     "פרק 24 — להכיר את השותף הדיגיטלי",
+     "פרק 25 — מי חושב על מה?",
+     "פרק 26 — לחשוב עם הבינה",
+     "פרק 27 — ללמוד ולהתפתח בעזרת הבינה",
+     "פרק 28 — לעבוד מהר בלי לוותר על איכות"
+    ]
+   }
+  ]
+ },
+ "check_at_migration": {
+  "connector": {
+   "running": true,
+   "library": "My Library",
+   "editable": true
+  },
+  "project_collection": "CriticalThinking",
+  "project_collection_found": true,
+  "project_collection_ids": [
+   "C1"
+  ],
+  "local_api": {
+   "status": 403,
+   "enabled": false,
+   "hint": "Enable Zotero > Settings > Advanced > allow other applications to communicate"
+  },
+  "web_api": {
+   "configured": false,
+   "write": false,
+   "hint": "Set ZOTERO_API_KEY (write access) and ZOTERO_LIBRARY_ID as user environment variables"
+  },
+  "word_plugin": {
+   "Zotero.dotm": true,
+   "startup_folder": "C:\\Users\\mcole\\AppData\\Roaming\\Microsoft\\Word\\STARTUP"
+  },
+  "can_search": false,
+  "can_write": false
+ },
+ "created_in_zotero": [],
+ "note": "No write access: collections not yet created. Run /book zotero sync -v 1 after configuring the Web API key."
+}

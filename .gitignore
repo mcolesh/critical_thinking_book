@@ -1,0 +1,28 @@
+# Google Drive shortcut files: pointers to Google Docs, not real files (cannot be read from disk)
+*.gdoc
+*.gsheet
+*.gslides
+*.gdraw
+*.gform
+*.gmap
+*.gsite
+*.gjam
+*.gscript
+*.gtable
+*.gnote
+
+# Google Drive sync leftovers
+.tmp.drivedownload/
+.tmp.driveupload/
+desktop.ini
+
+# Office lock/temp files (created while a file is open in Word)
+~$*
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+
+# Local Claude Code settings (may hold personal permissions)
+.claude/settings.local.json

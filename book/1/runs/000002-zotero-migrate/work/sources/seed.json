@@ -1,0 +1,1411 @@
+{
+ "version": 1,
+ "collection_path": [
+  "CriticalThinking",
+  "גרסה 1",
+  "חלק א׳ — החשיבה האנושית: אופייה ומגבלותיה",
+  "פרק 01 — כיצד אנו חושבים?"
+ ],
+ "covers": [
+  "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md"
+ ],
+ "sources": [
+  {
+   "id": "evans2013",
+   "status": "Verified",
+   "read": "full",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "K2",
+    "K3",
+    "K4",
+    "E6",
+    "E7",
+    "E8",
+    "R1"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1177/1745691612460685"
+   }
+  },
+  {
+   "id": "kahneman2011",
+   "status": "Verified",
+   "read": "sections pp.19-30,44-47 (FSG 2011)",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "P5",
+    "K1",
+    "K2",
+    "K3",
+    "K6",
+    "E8"
+   ],
+   "csl": {
+    "type": "book",
+    "title": "Thinking, fast and slow",
+    "author": [
+     {
+      "family": "Kahneman",
+      "given": "Daniel"
+     }
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2011
+      ]
+     ]
+    },
+    "publisher": "Farrar, Straus and Giroux"
+   }
+  },
+  {
+   "id": "frederick2005",
+   "status": "Verified",
+   "read": "full pp.25-30, table 4",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "K3",
+    "R8",
+    "X2",
+    "X3",
+    "X4",
+    "X5"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1257/089533005775196732"
+   }
+  },
+  {
+   "id": "meyer2018",
+   "status": "Verified",
+   "read": "abstract, intro, appendices",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "X5",
+    "X6"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1017/S1930297500007683"
+   }
+  },
+  {
+   "id": "delange2018",
+   "status": "Verified",
+   "read": "accepted manuscript: abstract, section 1, captions",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "P1",
+    "P2"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1016/j.tics.2018.06.002"
+   }
+  },
+  {
+   "id": "finucane2000",
+   "status": "Verified",
+   "read": "abstract, method",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "E2"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "title": "The affect heuristic in judgments of risks and benefits",
+    "author": [
+     {
+      "family": "Finucane"
+     },
+     {
+      "family": "Alhakami"
+     },
+     {
+      "family": "Slovic"
+     },
+     {
+      "family": "Johnson"
+     }
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2000
+      ]
+     ]
+    },
+    "container-title": "Journal of Behavioral Decision Making",
+    "volume": "13",
+    "issue": "1",
+    "page": "1-17"
+   }
+  },
+  {
+   "id": "dunn2006",
+   "status": "Verified",
+   "read": "accepted manuscript: abstract, intro, conclusion",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "E3"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1016/j.neubiorev.2005.07.001"
+   }
+  },
+  {
+   "id": "burgoyne2021",
+   "status": "Verified",
+   "read": "abstract, intro (online first; final volume unverified)",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "R3"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1080/13546783.2021.2008003"
+   }
+  },
+  {
+   "id": "henrich2010",
+   "status": "Verified",
+   "read": "preprint: Muller-Lyer section",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "P6"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "title": "The weirdest people in the world?",
+    "author": [
+     {
+      "family": "Henrich"
+     },
+     {
+      "family": "Heine"
+     },
+     {
+      "family": "Norenzayan"
+     }
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2010
+      ]
+     ]
+    },
+    "container-title": "Behavioral and Brain Sciences",
+    "volume": "33",
+    "issue": "2-3",
+    "page": "61-83"
+   }
+  },
+  {
+   "id": "connors2015",
+   "status": "Verified",
+   "read": "full page via retrieval tool",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "B1",
+    "B2"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.3389/fpsyg.2014.01588"
+   }
+  },
+  {
+   "id": "sep_bounded",
+   "status": "Verified",
+   "read": "first half of entry via retrieval tool",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "S1",
+    "S2",
+    "S3",
+    "S6"
+   ],
+   "csl": {
+    "type": "entry-encyclopedia",
+    "title": "Bounded rationality",
+    "container-title": "Stanford Encyclopedia of Philosophy",
+    "URL": "https://plato.stanford.edu/entries/bounded-rationality/",
+    "issued": {
+     "date-parts": [
+      [
+       2024
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "stanovichwest2014",
+   "status": "Verified",
+   "read": "full page via retrieval tool",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "R2"
+   ],
+   "csl": {
+    "type": "article-magazine",
+    "title": "What intelligence tests miss",
+    "author": [
+     {
+      "family": "Stanovich"
+     },
+     {
+      "family": "West"
+     }
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2014
+      ]
+     ]
+    },
+    "container-title": "The Psychologist"
+   }
+  },
+  {
+   "id": "makay2019",
+   "status": "Verified",
+   "read": "full page via retrieval tool",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "R6",
+    "R7"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.3389/fpsyg.2019.01889"
+   }
+  },
+  {
+   "id": "sinayev2015",
+   "status": "Verified",
+   "read": "full page via retrieval tool",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "R8"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.3389/fpsyg.2015.00532"
+   }
+  },
+  {
+   "id": "deneys2023",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "D3",
+    "D6"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1017/S0140525X2200142X"
+   }
+  },
+  {
+   "id": "toplak2011",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "R4"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.3758/s13421-011-0104-1"
+   }
+  },
+  {
+   "id": "bruine2007",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "R5"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1037/0022-3514.92.5.938"
+   }
+  },
+  {
+   "id": "stanovich1993",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "R6"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1177/002221949302600803"
+   }
+  },
+  {
+   "id": "lerner2015",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "E1"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1146/annurev-psych-010213-115043"
+   }
+  },
+  {
+   "id": "maia2004",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "E3"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1073/pnas.0406666101"
+   }
+  },
+  {
+   "id": "hasson2005",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "B3"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1111/j.0956-7976.2005.01576.x"
+   }
+  },
+  {
+   "id": "firestone2016",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "P4"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1017/S0140525X15000965"
+   }
+  },
+  {
+   "id": "walsh2020",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "P3"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1111/nyas.14321"
+   }
+  },
+  {
+   "id": "kersten2004",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "P1"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1146/annurev.psych.55.090902.142005"
+   }
+  },
+  {
+   "id": "keren2009",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "D5"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1111/j.1745-6924.2009.01164.x"
+   }
+  },
+  {
+   "id": "hagger2016",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "K5"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1177/1745691616652873"
+   }
+  },
+  {
+   "id": "vohs2021",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "K5"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1177/0956797621989733"
+   }
+  },
+  {
+   "id": "simon1955",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "S1"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.2307/1884852"
+   }
+  },
+  {
+   "id": "simon1956",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "S2"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1037/h0042769"
+   }
+  },
+  {
+   "id": "gilbert1991",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "B3"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1037/0003-066X.46.2.107"
+   }
+  },
+  {
+   "id": "gilbert1993",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "B3"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1037/0022-3514.65.2.221"
+   }
+  },
+  {
+   "id": "nadarevic2019",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "B3"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.3758/s13421-019-00940-6"
+   }
+  },
+  {
+   "id": "kruglanski2011",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "D5"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1037/a0020762"
+   }
+  },
+  {
+   "id": "melnikoff2018",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "D5"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1016/j.tics.2018.02.001"
+   }
+  },
+  {
+   "id": "pennycook2018",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "D5"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1016/j.tics.2018.04.008"
+   }
+  },
+  {
+   "id": "pennycook2015",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "D6"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1016/j.cogpsych.2015.05.001"
+   }
+  },
+  {
+   "id": "clark2013",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "P3"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1017/S0140525X12000477"
+   }
+  },
+  {
+   "id": "thompson2011",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "E4"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1016/j.cogpsych.2011.06.001"
+   }
+  },
+  {
+   "id": "bago2019",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "D3",
+    "X3"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1080/13546783.2018.1507949"
+   }
+  },
+  {
+   "id": "deneys2013",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "E5"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.3758/s13423-013-0384-5"
+   }
+  },
+  {
+   "id": "stanovichwest2008",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "R2"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1037/0022-3514.94.4.672"
+   }
+  },
+  {
+   "id": "ecker2022",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "B4"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1038/s44159-021-00006-y"
+   }
+  },
+  {
+   "id": "bialek2018",
+   "status": "Needs Review",
+   "read": "abstract/metadata/secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "X6"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.3758/s13428-017-0963-x"
+   }
+  },
+  {
+   "id": "stanovich2011",
+   "status": "Needs Review",
+   "read": "publisher catalogue only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "R1"
+   ],
+   "csl": {
+    "type": "book",
+    "title": "Rationality and the reflective mind",
+    "author": [
+     {
+      "family": "Stanovich"
+     }
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2011
+      ]
+     ]
+    },
+    "publisher": "Oxford University Press",
+    "ISBN": "9780195341140"
+   }
+  },
+  {
+   "id": "stanovich2016",
+   "status": "Needs Review",
+   "read": "catalogue only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "R7"
+   ],
+   "csl": {
+    "type": "book",
+    "title": "The rationality quotient",
+    "author": [
+     {
+      "family": "Stanovich"
+     },
+     {
+      "family": "West"
+     },
+     {
+      "family": "Toplak"
+     }
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2016
+      ]
+     ]
+    },
+    "publisher": "MIT Press"
+   }
+  },
+  {
+   "id": "glockner2016",
+   "status": "Needs Review",
+   "read": "secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "K5"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "author": [
+     {
+      "family": "Glöckner"
+     }
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2016
+      ]
+     ]
+    },
+    "container-title": "Judgment and Decision Making",
+    "volume": "11",
+    "issue": "6",
+    "page": "601-610"
+   }
+  },
+  {
+   "id": "meyer2023",
+   "status": "Candidate",
+   "read": "secondary only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "X7"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1016/j.cognition.2023.105380"
+   }
+  },
+  {
+   "id": "wood2019",
+   "status": "Candidate",
+   "read": "metadata only - claim not verified",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "B5"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1007/s11109-018-9443-y"
+   }
+  },
+  {
+   "id": "claassen2025",
+   "status": "Rejected",
+   "read": "press release only - claim unsupported, do not use",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "S7"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "DOI": "10.1016/j.appet.2025.107928"
+   }
+  },
+  {
+   "id": "simon1957",
+   "status": "Candidate",
+   "read": "via SEP only",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "S3"
+   ],
+   "csl": {
+    "type": "book",
+    "title": "Models of man",
+    "author": [
+     {
+      "family": "Simon"
+     }
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       1957
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "simon1990",
+   "status": "Candidate",
+   "read": "not verified",
+   "chapters": [
+    1
+   ],
+   "claims": [
+    "S5"
+   ],
+   "csl": {
+    "type": "article-journal",
+    "author": [
+     {
+      "family": "Simon"
+     }
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       1990
+      ]
+     ]
+    },
+    "container-title": "Annual Review of Psychology",
+    "volume": "41",
+    "page": "1-20"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "id": "B1",
+   "chapter": 1,
+   "sources": [
+    "connors2015"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#B1"
+  },
+  {
+   "id": "B2",
+   "chapter": 1,
+   "sources": [
+    "connors2015"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#B2"
+  },
+  {
+   "id": "B3",
+   "chapter": 1,
+   "sources": [
+    "hasson2005",
+    "gilbert1991",
+    "gilbert1993",
+    "nadarevic2019"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#B3"
+  },
+  {
+   "id": "B4",
+   "chapter": 1,
+   "sources": [
+    "ecker2022"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#B4"
+  },
+  {
+   "id": "B5",
+   "chapter": 1,
+   "sources": [
+    "wood2019"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#B5"
+  },
+  {
+   "id": "D1",
+   "chapter": 1,
+   "sources": [
+    "evans2013"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#D1"
+  },
+  {
+   "id": "D2",
+   "chapter": 1,
+   "sources": [
+    "evans2013"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#D2"
+  },
+  {
+   "id": "D3",
+   "chapter": 1,
+   "sources": [
+    "evans2013",
+    "deneys2023",
+    "bago2019"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#D3"
+  },
+  {
+   "id": "D4",
+   "chapter": 1,
+   "sources": [
+    "evans2013"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#D4"
+  },
+  {
+   "id": "D5",
+   "chapter": 1,
+   "sources": [
+    "evans2013",
+    "keren2009",
+    "kruglanski2011",
+    "melnikoff2018",
+    "pennycook2018"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#D5"
+  },
+  {
+   "id": "D6",
+   "chapter": 1,
+   "sources": [
+    "evans2013",
+    "deneys2023",
+    "pennycook2015"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#D6"
+  },
+  {
+   "id": "E1",
+   "chapter": 1,
+   "sources": [
+    "lerner2015"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#E1"
+  },
+  {
+   "id": "E2",
+   "chapter": 1,
+   "sources": [
+    "finucane2000"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#E2"
+  },
+  {
+   "id": "E3",
+   "chapter": 1,
+   "sources": [
+    "dunn2006",
+    "maia2004"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#E3"
+  },
+  {
+   "id": "E4",
+   "chapter": 1,
+   "sources": [
+    "thompson2011"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#E4"
+  },
+  {
+   "id": "E5",
+   "chapter": 1,
+   "sources": [
+    "deneys2013"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#E5"
+  },
+  {
+   "id": "E6",
+   "chapter": 1,
+   "sources": [
+    "evans2013"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#E6"
+  },
+  {
+   "id": "E7",
+   "chapter": 1,
+   "sources": [
+    "evans2013"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#E7"
+  },
+  {
+   "id": "E8",
+   "chapter": 1,
+   "sources": [
+    "evans2013",
+    "kahneman2011"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#E8"
+  },
+  {
+   "id": "K1",
+   "chapter": 1,
+   "sources": [
+    "kahneman2011"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#K1"
+  },
+  {
+   "id": "K2",
+   "chapter": 1,
+   "sources": [
+    "evans2013",
+    "kahneman2011"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#K2"
+  },
+  {
+   "id": "K3",
+   "chapter": 1,
+   "sources": [
+    "evans2013",
+    "kahneman2011",
+    "frederick2005"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#K3"
+  },
+  {
+   "id": "K4",
+   "chapter": 1,
+   "sources": [
+    "evans2013"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#K4"
+  },
+  {
+   "id": "K5",
+   "chapter": 1,
+   "sources": [
+    "hagger2016",
+    "vohs2021",
+    "glockner2016"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#K5"
+  },
+  {
+   "id": "K6",
+   "chapter": 1,
+   "sources": [
+    "kahneman2011"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#K6"
+  },
+  {
+   "id": "P1",
+   "chapter": 1,
+   "sources": [
+    "delange2018",
+    "kersten2004"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#P1"
+  },
+  {
+   "id": "P2",
+   "chapter": 1,
+   "sources": [
+    "delange2018"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#P2"
+  },
+  {
+   "id": "P3",
+   "chapter": 1,
+   "sources": [
+    "walsh2020",
+    "clark2013"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#P3"
+  },
+  {
+   "id": "P4",
+   "chapter": 1,
+   "sources": [
+    "firestone2016"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#P4"
+  },
+  {
+   "id": "P5",
+   "chapter": 1,
+   "sources": [
+    "kahneman2011"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#P5"
+  },
+  {
+   "id": "P6",
+   "chapter": 1,
+   "sources": [
+    "henrich2010"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#P6"
+  },
+  {
+   "id": "R1",
+   "chapter": 1,
+   "sources": [
+    "evans2013",
+    "stanovich2011"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#R1"
+  },
+  {
+   "id": "R2",
+   "chapter": 1,
+   "sources": [
+    "stanovichwest2014",
+    "stanovichwest2008"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#R2"
+  },
+  {
+   "id": "R3",
+   "chapter": 1,
+   "sources": [
+    "burgoyne2021"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#R3"
+  },
+  {
+   "id": "R4",
+   "chapter": 1,
+   "sources": [
+    "toplak2011"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#R4"
+  },
+  {
+   "id": "R5",
+   "chapter": 1,
+   "sources": [
+    "bruine2007"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#R5"
+  },
+  {
+   "id": "R6",
+   "chapter": 1,
+   "sources": [
+    "makay2019",
+    "stanovich1993"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#R6"
+  },
+  {
+   "id": "R7",
+   "chapter": 1,
+   "sources": [
+    "makay2019",
+    "stanovich2016"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#R7"
+  },
+  {
+   "id": "R8",
+   "chapter": 1,
+   "sources": [
+    "frederick2005",
+    "sinayev2015"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#R8"
+  },
+  {
+   "id": "S1",
+   "chapter": 1,
+   "sources": [
+    "sep_bounded",
+    "simon1955"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#S1"
+  },
+  {
+   "id": "S2",
+   "chapter": 1,
+   "sources": [
+    "sep_bounded",
+    "simon1956"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#S2"
+  },
+  {
+   "id": "S3",
+   "chapter": 1,
+   "sources": [
+    "sep_bounded",
+    "simon1957"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#S3"
+  },
+  {
+   "id": "S5",
+   "chapter": 1,
+   "sources": [
+    "simon1990"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#S5"
+  },
+  {
+   "id": "S6",
+   "chapter": 1,
+   "sources": [
+    "sep_bounded"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#S6"
+  },
+  {
+   "id": "S7",
+   "chapter": 1,
+   "sources": [
+    "claassen2025"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#S7"
+  },
+  {
+   "id": "X2",
+   "chapter": 1,
+   "sources": [
+    "frederick2005"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#X2"
+  },
+  {
+   "id": "X3",
+   "chapter": 1,
+   "sources": [
+    "frederick2005",
+    "bago2019"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#X3"
+  },
+  {
+   "id": "X4",
+   "chapter": 1,
+   "sources": [
+    "frederick2005"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#X4"
+  },
+  {
+   "id": "X5",
+   "chapter": 1,
+   "sources": [
+    "frederick2005",
+    "meyer2018"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#X5"
+  },
+  {
+   "id": "X6",
+   "chapter": 1,
+   "sources": [
+    "meyer2018",
+    "bialek2018"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#X6"
+  },
+  {
+   "id": "X7",
+   "chapter": 1,
+   "sources": [
+    "meyer2023"
+   ],
+   "map": "runs/000001-start/work/agents/01-evidence-ch01-prewrite.md#X7"
+  }
+ ]
+}
